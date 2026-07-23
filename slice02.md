@@ -1,0 +1,1 @@
+Produced through the gateway under a Cognito token.
